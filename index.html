@@ -1,1 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Engineering portfolio of Matthew Lee, University of Michigan electrical engineering student.">
+<title>Matthew Lee | Electrical Engineering</title>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+</head><body><a class="skip" href="#main-content">Skip to content</a>
+<header class="nav-shell"><nav class="container site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a></nav></header>
 
+<main id="main-content" class="container">
+  <section id="about" class="hero" aria-labelledby="name">
+    <h1 id="name">Matthew Lee</h1>
+    <p class="school">University of Michigan – Ann Arbor</p>
+    <p class="degree">B.S.E. in Electrical Engineering · Minor in Artificial Intelligence</p>
+    <p class="introduction">I am a student studying electrical engineering and artificial intelligence with an interest in PCB design, embedded hardware, and FPGA development.</p>
+    <div class="professional-links">
+      <a class="button" href="assets/resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="mailto:lemat@umich.edu">Email</a>
+      <a class="button secondary" href="https://www.linkedin.com/in/matthewlee1707/">LinkedIn</a>
+      <a class="button secondary" href="https://github.com/lemat210">GitHub</a>
+    </div>
+  </section>
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Selected projects</h2>
+    <div class="projects-list"><a class="project-card" href="projects/fpga/"><div class="project-visual"><div class="diagram" role="img" aria-label="Planned camera pipeline: OV7670 camera to Tang Nano 20K FPGA processing and inference, then Nano ESP32 wireless commands">
+<p class="diagram-label">Planned system architecture</p><div class="node">OV7670 camera</div><div class="flow-arrow" aria-hidden="true">↓</div><div class="node primary">Tang Nano 20K · FPGA</div><div class="flow-arrow" aria-hidden="true">↓</div><div class="node">Arduino Nano ESP32 · BLE / Wi-Fi</div></div></div><div class="project-content"><p class="project-meta">Personal project · In development</p><h3>FPGA-Based Universal Gesture-Control Hub</h3><p>A standalone gesture-control hub using FPGA camera processing and compact neural-network inference, with an ESP32 handling wireless device control.</p><span class="text-link">View project <span aria-hidden="true">→</span></span></div></a><a class="project-card" href="projects/leafiq/"><div class="project-visual"><img src="assets/images/leafiq-pcb.webp" alt="LeafIQ PCB model with the controller and board connectors"></div><div class="project-content"><p class="project-meta">Embedded systems · Product development</p><h3>LeafIQ</h3><p>A connected plant-monitoring platform that collects environmental sensor data using an ESP32, transfers it to an AWS database, and presents plant-health analytics through a dashboard with an AI advice interface.</p><span class="text-link">View project <span aria-hidden="true">→</span></span></div></a><a class="project-card" href="projects/um-autonomy/"><div class="project-visual"><img src="assets/images/um-autonomy-pcb.webp" alt="KiCad 3D render of UM Autonomy’s EBox monitoring PCB with electronic components and terminal blocks"></div><div class="project-content"><p class="project-meta">Electrical engineering · PCB design</p><h3>UM Autonomy EBox Monitoring PCB</h3><p>A custom electrical system monitor PCB for an autonomous boat, designed to track voltage, current, and temperature and address enclosure overheating.</p><span class="text-link">View project <span aria-hidden="true">→</span></span></div></a></div>
+  </section>
+  <section id="experience" class="section" aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience</h2>
+    <ol class="experience-list" aria-label="Experience timeline, most recent first">
+      <li class="experience-item">
+        <div class="experience-heading"><h3>UM Autonomy</h3><p class="experience-role">Electrical Engineer</p><p class="dates">August 2026 – Present</p></div>
+        <p class="experience-description">Developing electronics enclosure monitoring hardware and supporting electrical system integration, requirements, and documentation.</p>
+      </li>
+      <li class="experience-item">
+        <div class="experience-heading"><h3>International Motors</h3><p class="experience-role">Software Development Intern</p><p class="dates">May 2026 – August 2026</p></div>
+        <p class="experience-description">Worked on Siemens NX validation workflows and developed a centralized SQL database to improve access to verified engineering data.</p>
+      </li>
+      <li class="experience-item">
+        <div class="experience-heading"><h3>Mars Rover Project Team</h3><p class="experience-role">Embedded Hardware Engineer</p><p class="dates">August 2025 – May 2026</p></div>
+        <p class="experience-description">Designed reverse-polarity protection and filtering circuits, researched components, and supported embedded hardware development for a competition rover.</p>
+      </li>
+    </ol>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><span>Matthew Lee</span><div class="footer-links"><a href="mailto:lemat@umich.edu">Email</a><a href="https://www.linkedin.com/in/matthewlee1707/">LinkedIn</a><a href="https://github.com/lemat210">GitHub</a></div></div></footer>
+</body></html>
